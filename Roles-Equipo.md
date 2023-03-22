@@ -1,4 +1,4 @@
-### Roles desempleados en el equipo
+### Roles desempeñados en el equipo
 
 #### Lider de proyecto
 
